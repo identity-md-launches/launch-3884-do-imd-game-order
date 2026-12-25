@@ -1,0 +1,29 @@
+{
+  "levels": [
+    {
+      "id": "lantern-bay",
+      "name": "Lantern Bay",
+      "note": "Slow sloops and plenty of light."
+    },
+    {
+      "id": "cutter-run",
+      "name": "Cutter Run",
+      "note": "Quick cutters that weave as they come."
+    },
+    {
+      "id": "foggy-shoals",
+      "name": "Foggy Shoals",
+      "note": "Phantoms fade from sight outside the beam."
+    },
+    {
+      "id": "galleon-moon",
+      "name": "Galleon Moon",
+      "note": "Heavy galleons soak up a lot of light."
+    },
+    {
+      "id": "captains-fleet",
+      "name": "Captain’s Fleet",
+      "note": "The captain dives when the light hurts."
+    }
+  ]
+}

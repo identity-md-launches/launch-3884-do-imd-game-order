@@ -1,0 +1,18 @@
+{
+  "id": "captains-fleet",
+  "name": "Captain’s Fleet",
+  "note": "The captain dives when the light hurts.",
+  "look": "aurora",
+  "seed": 311,
+  "lamps": 4,
+  "beam": { "width": 17, "turn": 230 },
+  "horn": 7,
+  "waves": [
+    { "ships": { "sloop": 10, "cutter": 4 }, "every": 1.41, "speed": 1.25, "spread": 60, "coins": 9, "boats": 0 },
+    { "ships": { "phantom": 8, "cutter": 8 }, "every": 1.24, "speed": 1.29, "spread": 65, "coins": 10, "boats": 1 },
+    { "ships": { "sloop": 10, "galleon": 5 }, "every": 1.21, "speed": 1.33, "spread": 68, "coins": 10, "boats": 0 },
+    { "ships": { "sloop": 7, "cutter": 5, "captain": 1 }, "every": 1.28, "speed": 1.31, "spread": 65, "coins": 9, "boats": 0 },
+    { "ships": { "phantom": 10, "cutter": 7, "galleon": 3 }, "every": 0.96, "speed": 1.48, "spread": 72, "coins": 11, "boats": 1 },
+    { "ships": { "sloop": 9, "cutter": 6, "phantom": 5, "galleon": 2, "captain": 1 }, "every": 0.91, "speed": 1.53, "spread": 72, "coins": 12, "boats": 0 }
+  ]
+}

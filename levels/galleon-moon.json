@@ -1,0 +1,17 @@
+{
+  "id": "galleon-moon",
+  "name": "Galleon Moon",
+  "note": "Heavy galleons soak up a lot of light.",
+  "look": "harvest",
+  "seed": 203,
+  "lamps": 4,
+  "beam": { "width": 17, "turn": 210 },
+  "horn": 7,
+  "waves": [
+    { "ships": { "sloop": 9, "galleon": 2 }, "every": 1.66, "speed": 1.22, "spread": 55, "coins": 11, "boats": 0 },
+    { "ships": { "sloop": 8, "galleon": 4 }, "every": 1.58, "speed": 1.27, "spread": 60, "coins": 12, "boats": 1 },
+    { "ships": { "cutter": 13, "galleon": 3 }, "every": 1.28, "speed": 1.32, "spread": 65, "coins": 12, "boats": 0 },
+    { "ships": { "phantom": 9, "galleon": 5 }, "every": 1.27, "speed": 1.36, "spread": 68, "coins": 12, "boats": 1 },
+    { "ships": { "sloop": 11, "cutter": 7, "galleon": 5 }, "every": 1.04, "speed": 1.47, "spread": 72, "coins": 13, "boats": 0 }
+  ]
+}

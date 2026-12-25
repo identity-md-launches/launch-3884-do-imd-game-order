@@ -1,0 +1,17 @@
+{
+  "id": "lantern-bay",
+  "name": "Lantern Bay",
+  "note": "Slow sloops and plenty of light.",
+  "look": "dusk",
+  "seed": 41,
+  "lamps": 5,
+  "beam": { "width": 20, "turn": 200 },
+  "horn": 6,
+  "waves": [
+    { "ships": { "sloop": 7 }, "every": 2.52, "speed": 1, "spread": 45, "coins": 10, "boats": 0 },
+    { "ships": { "sloop": 11 }, "every": 2.1, "speed": 1.05, "spread": 55, "coins": 12, "boats": 0 },
+    { "ships": { "sloop": 14 }, "every": 1.89, "speed": 1.1, "spread": 60, "coins": 13, "boats": 1 },
+    { "ships": { "sloop": 14, "cutter": 3 }, "every": 1.68, "speed": 1.15, "spread": 65, "coins": 14, "boats": 0 },
+    { "ships": { "sloop": 16, "cutter": 5 }, "every": 1.47, "speed": 1.2, "spread": 70, "coins": 15, "boats": 1 }
+  ]
+}
